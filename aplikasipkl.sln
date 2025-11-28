@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aplikasipkl", "aplikasipkl\aplikasipkl.csproj", "{D72EDC14-F443-4500-B3EA-424331B6EB5E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D72EDC14-F443-4500-B3EA-424331B6EB5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D72EDC14-F443-4500-B3EA-424331B6EB5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D72EDC14-F443-4500-B3EA-424331B6EB5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D72EDC14-F443-4500-B3EA-424331B6EB5E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A899C479-4C3D-428D-833B-83A52F09E8D6}
+	EndGlobalSection
+EndGlobal
